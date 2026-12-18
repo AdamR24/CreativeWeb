@@ -1,0 +1,8 @@
+argon2-cffi
+python-dotenv
+tornado
+msgspec
+tortoise-orm
+nh3
+colorama
+tzdata # Needed for windows only

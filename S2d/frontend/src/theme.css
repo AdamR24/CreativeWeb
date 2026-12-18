@@ -1,0 +1,160 @@
+:root {
+	--bg: #0c0e12;
+	--bg-raise: #12151c;
+	--fg: #d6dae2;
+	--fg-dim: #8a91a0;
+	--success: #6fd08c;
+	--error: #e06c75;
+	--warning: #d8a657;
+	--link: #56b6c2;
+}
+
+.seg {
+	white-space: pre-wrap;
+	text-shadow: 0 0 8px rgba(214, 218, 226, 0.18);
+}
+
+.seg-dim {
+	color: var(--fg-dim);
+}
+.seg-success {
+	color: var(--success);
+}
+.seg-error {
+	color: var(--error);
+}
+.seg-warning {
+	color: var(--warning);
+}
+.seg-link {
+	color: var(--link);
+}
+.seg-header {
+	color: var(--fg);
+	font-weight: 600;
+}
+.seg-action:hover {
+	text-decoration: underline;
+}
+
+.crt {
+	position: relative;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.topbar {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	padding: 0.4rem 1rem;
+	background: var(--bg-raise);
+	border-bottom: 1px solid rgba(214, 218, 226, 0.12);
+}
+
+.brand {
+	color: var(--fg);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+}
+
+.topbar-session {
+	color: var(--fg-dim);
+	margin-left: auto;
+}
+
+.ws-status {
+	color: var(--fg-dim);
+}
+.ws-online {
+	color: var(--success);
+}
+.ws-connecting {
+	color: var(--warning);
+}
+
+main {
+	flex: 1;
+	min-height: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.grid-table {
+	border-collapse: collapse;
+	width: 100%;
+	font-size: 13px;
+}
+
+.grid-table th {
+	text-align: left;
+	color: var(--fg-dim);
+	font-weight: 400;
+	border-bottom: 1px solid rgba(214, 218, 226, 0.12);
+	padding: 0.25rem 0.6rem;
+}
+
+.grid-table td {
+	padding: 0.2rem 0.6rem;
+	white-space: nowrap;
+}
+
+.grid-table tbody tr:hover {
+	background: rgba(214, 218, 226, 0.05);
+}
+
+.grid-table tr.selected {
+	background: rgba(86, 182, 194, 0.14);
+}
+
+.grid-table tr.group-row {
+	color: var(--link);
+	cursor: pointer;
+}
+
+.grid-table tr.detail-row td {
+	color: var(--fg-dim);
+	white-space: normal;
+}
+
+.entropy-cell {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.entropy-bar {
+	width: 5rem;
+	height: 0.5rem;
+	background: rgba(214, 218, 226, 0.12);
+	display: inline-block;
+}
+
+.entropy-fill {
+	display: block;
+	height: 100%;
+	background: var(--link);
+}
+
+.panel-title {
+	margin: 0 0 0.5rem;
+	font-size: 14px;
+	color: var(--fg);
+}
+
+.summary {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 0.15rem 0.8rem;
+	margin: 0;
+}
+
+.summary dt {
+	color: var(--fg-dim);
+}
+
+.summary dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
